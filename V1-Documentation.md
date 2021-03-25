@@ -168,7 +168,7 @@ URL Format
 
 ``` 
 
-https://bank-apis.justinclicks.com/API/Excel/bank_name_1.xlsx
+https://bank-apis.justinclicks.com/API/V1/Excel/bank_name_1.xlsx
 
 ``` 
 
